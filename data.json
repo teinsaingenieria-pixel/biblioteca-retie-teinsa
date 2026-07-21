@@ -1,0 +1,163 @@
+[
+  {
+    "categoria": "Interruptores termomagnéticos",
+    "marca": "LS / LG Electric",
+    "referencia": "ABN, EBS, ABS, EBN — 5 A a 1200 A",
+    "certificado": "02021",
+    "organismo": "CIDET",
+    "fecha": "Renovado 30/11/2024",
+    "vencimiento": "29/11/2027",
+    "estado": "Vigente",
+    "docs": [
+      [
+        "Certificado y anexo",
+        "documentos/cert-02021-breakers-ls.pdf"
+      ]
+    ],
+    "nota": "Validar referencia completa, número de polos, corriente nominal y accesorios contra la placa instalada."
+  },
+  {
+    "categoria": "Contactores y arrancadores",
+    "marca": "Schneider Electric",
+    "referencia": "Contactores y minicontactores — planta China",
+    "certificado": "3623",
+    "organismo": "QCERT",
+    "fecha": "Otorgado 25/11/2025",
+    "vencimiento": "24/11/2030",
+    "estado": "Vigente",
+    "docs": [
+      [
+        "Certificado y anexo",
+        "documentos/cert-3623-contactores-schneider.pdf"
+      ]
+    ],
+    "nota": "El anexo contiene las referencias certificadas. Buscar la referencia exacta antes de usar el documento como soporte."
+  },
+  {
+    "categoria": "Contactores y arrancadores",
+    "marca": "Schneider Electric",
+    "referencia": "Contactores y minicontactores — planta India",
+    "certificado": "3778",
+    "organismo": "QCERT",
+    "fecha": "Otorgado 27/01/2026",
+    "vencimiento": "26/01/2031",
+    "estado": "Vigente",
+    "docs": [
+      [
+        "Certificado y anexo",
+        "documentos/cert-3778-contactores-schneider.pdf"
+      ]
+    ],
+    "nota": "El anexo contiene 717 páginas. Buscar la referencia exacta antes de presentar el certificado."
+  },
+  {
+    "categoria": "Contactores y arrancadores",
+    "marca": "Schneider Electric",
+    "referencia": "LC1F330",
+    "certificado": "Pendiente de asociación exacta",
+    "organismo": "QCERT / Schneider",
+    "fecha": "Ficha técnica disponible",
+    "vencimiento": "—",
+    "estado": "Pendiente",
+    "docs": [
+      [
+        "Ficha técnica",
+        "documentos/ficha-lc1f330-schneider.pdf"
+      ],
+      [
+        "Certificado 3623",
+        "documentos/cert-3623-contactores-schneider.pdf"
+      ],
+      [
+        "Certificado 3778",
+        "documentos/cert-3778-contactores-schneider.pdf"
+      ]
+    ],
+    "nota": "La ficha técnica indica producto discontinuado. Debe confirmarse en cuál certificado y anexo aparece exactamente LC1F330."
+  },
+  {
+    "categoria": "Tableros y celdas",
+    "marca": "JH Ingenieros Eléctricos S.A.S.",
+    "referencia": "Celdas MT, tableros BT, encerramientos y cajas",
+    "certificado": "1334 / 1389 / 1390 / 2776",
+    "organismo": "QCERT",
+    "fecha": "Consulta visible actualizada 04/05/2023",
+    "vencimiento": "Por confirmar",
+    "estado": "Consulta",
+    "docs": [
+      [
+        "Consulta QCERT",
+        "documentos/consulta-qcert-jh-ingenieros.pdf"
+      ]
+    ],
+    "nota": "El archivo cargado es una consulta de base de datos. Para expediente final deben anexarse los certificados completos individuales."
+  },
+  {
+    "categoria": "Conductores de baja tensión",
+    "marca": "CENTELSA / CENTELSA by Nexans",
+    "referencia": "HFFR-LS / FLEX HFFR-LS",
+    "certificado": "CP25_AA00002",
+    "organismo": "CIDET",
+    "fecha": "Actualizado 17/03/2026",
+    "vencimiento": "16/03/2030",
+    "estado": "Vigente",
+    "docs": [
+      [
+        "Certificado y anexo",
+        "documentos/cert-cp25-aa00002-centelsa-hffr-ls.pdf"
+      ]
+    ],
+    "nota": "600 V. Validar calibre, material conductor, número de conductores y construcción exacta."
+  },
+  {
+    "categoria": "Conductores de media tensión",
+    "marca": "CENTELSA / CENTELSA by Nexans",
+    "referencia": "IEC 60502-2 — 10 mm² a 1600 mm²",
+    "certificado": "CP25_AA00032",
+    "organismo": "CIDET",
+    "fecha": "Otorgado 08/10/2025",
+    "vencimiento": "07/10/2030",
+    "estado": "Vigente",
+    "docs": [
+      [
+        "Certificado y anexo",
+        "documentos/cert-cp25-aa00032-centelsa-media-tension.pdf"
+      ]
+    ],
+    "nota": "Validar tensión, aislamiento, pantalla metálica, material conductor y cubierta instalada."
+  },
+  {
+    "categoria": "Tableros eléctricos",
+    "marca": "Legrand / Luminex",
+    "referencia": "Familias TML, TMLE, TMLET, TBL, TWTRAC y otras",
+    "certificado": "01626",
+    "organismo": "CIDET",
+    "fecha": "Renovado 29/08/2022",
+    "vencimiento": "29/08/2025",
+    "estado": "Vencido",
+    "docs": [
+      [
+        "Certificado histórico",
+        "documentos/cert-01626-tableros-legrand-luminex.pdf"
+      ]
+    ],
+    "nota": "No debe presentarse como vigente en 2026. Se conserva únicamente como antecedente documental."
+  },
+  {
+    "categoria": "Tableros eléctricos",
+    "marca": "Schneider Electric",
+    "referencia": "Distribución, CCM, condensadores y arrancadores",
+    "certificado": "3618",
+    "organismo": "QCERT",
+    "fecha": "Modificado 27/03/2026",
+    "vencimiento": "20/11/2030",
+    "estado": "Vigente",
+    "docs": [
+      [
+        "Certificado y anexo",
+        "documentos/cert-3618-tableros-schneider.pdf"
+      ]
+    ],
+    "nota": "Validar tipo de tablero, corriente, tensión, capacidad de cortocircuito y configuración constructiva."
+  }
+]

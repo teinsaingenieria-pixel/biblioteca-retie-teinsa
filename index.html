@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Biblioteca de certificados RETIE de TEINSA Ingenieros S.A.S.">
+<title>Biblioteca RETIE | TEINSA Ingenieros S.A.S.</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header>
+  <div class="tag">Biblioteca documental empresarial</div>
+  <h1>Certificados RETIE</h1>
+  <p><strong>TEINSA Ingenieros S.A.S.</strong> — NIT 901616607-3</p>
+  <p>Portal de consulta de certificados, anexos y fichas técnicas asociados a productos eléctricos.</p>
+</header>
+<div class="notice">
+  <strong>Borrador para revisión:</strong> antes de utilizar un documento en un expediente final, compruebe vigencia, alcance y coincidencia con la placa del producto instalado.
+</div>
+<main>
+  <div class="toolbar">
+    <input id="q" placeholder="Buscar marca, referencia, certificado o categoría">
+    <select id="cat"><option value="">Todas las categorías</option></select>
+    <select id="state"><option value="">Todos los estados</option></select>
+    <button onclick="window.print()">Imprimir / PDF</button>
+  </div>
+  <div class="summary">
+    <div class="chip" id="count">Cargando registros…</div>
+    <div class="chip">Documentos alojados: 9</div>
+    <div class="chip">Actualización: 21/07/2026</div>
+  </div>
+  <section class="grid" id="grid"></section>
+</main>
+<footer>
+  Esta plataforma es una web estática. Puede mantenerse publicada indefinidamente mientras el repositorio o alojamiento permanezca activo.
+  Los certificados sí tienen vigencia propia y deben reemplazarse cuando sean renovados, suspendidos o vencidos.
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
